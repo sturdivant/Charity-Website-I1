@@ -1,0 +1,39 @@
+h1,
+.header {
+    font-family: Monospace;
+    color: bisque;
+}
+
+.highlight {
+    background-color: bisque;
+    color: burlywood;
+}
+
+#main-title {
+    font-weight: bold;
+    font-family: Tahoma;
+}
+
+h2 {
+    color: rgb(255, 255, 255);
+}
+
+body {
+    margin: 20px;
+    background-color: burlywood;
+}
+
+p,
+li,
+#table {
+    color: rgb(109, 86, 54);
+}
+
+.top,
+.archive {
+    color:black
+}
+
+.image {
+    border: 5px solid black;
+}
